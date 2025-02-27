@@ -1,0 +1,3 @@
+([('main',
+   '/Users/kentongelis/Desktop/Personal Code/Chess/src/dist/main',
+   'EXECUTABLE')],)
